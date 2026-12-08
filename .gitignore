@@ -1,0 +1,21 @@
+
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Bb]uild/
+[Bb]uilds/
+
+# IDE files
+.vs/
+.vscode/
+
+# Temporary files
+.utmp/
+
+# Operating system files
+.DS_Store
+Thumbs.db

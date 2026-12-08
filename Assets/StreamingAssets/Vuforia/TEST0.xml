@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="conv22" size="0.060000 0.124784" />
+    <ImageTarget name="screenshot_2025-05-26-11-19-22-244_com" size="0.080000 0.065614" />
+    <ImageTarget name="SMPS" size="0.150000 0.121459" />
+    <ImageTarget name="CONV2" size="0.070000 0.112000" />
+    <ImageTarget name="conv" size="0.070000 0.128649" />
+    <ImageTarget name="realie" size="0.100000 0.074277" />
+    <ImageTarget name="ESP32" size="0.080000 0.056677" />
+  </Tracking>
+</QCARConfig>
